@@ -58,7 +58,7 @@ ${body}
 </main>
 <footer class="field c" id="contact">
 <div class="wrap contact">
-${contact ? `<div class="ask"><h2>Bring me a problem worth measuring</h2>
+${contact ? `<div class="ask"><h2>Let's work on something useful</h2>
 <div><p>I’d like to hear from hospitals, radiologists and researchers who work on liver imaging, and from anyone with data they can’t make sense of.</p>
 <p><a class="mail" href="mailto:${site.email}">${site.email}</a></p>
 <div class="acts"><button class="btn" type="button" data-copy="${site.email}" hidden>Copy email address</button><a href="${site.linkedin}">Find me on LinkedIn</a></div></div></div>

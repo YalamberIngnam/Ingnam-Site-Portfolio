@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recognising who is on campus, in real time | Yalamber Ingnam</title>
+<meta name="description" content="A group-built prototype that finds people on camera, matches the faces it knows and sends the ones it doesn’t to a person for review.">
+<link rel="canonical" href="https://yalamberingnam.github.io/work/campus-identification.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yalamber Ingnam">
+<meta property="og:title" content="Recognising who is on campus, in real time | Yalamber Ingnam">
+<meta property="og:description" content="A group-built prototype that finds people on camera, matches the faces it knows and sends the ones it doesn’t to a person for review.">
+<meta property="og:url" content="https://yalamberingnam.github.io/work/campus-identification.html">
+<meta property="og:image" content="https://yalamberingnam.github.io/assets/share.png">
+<meta property="og:image:alt" content="The name Yalamber Ingnam beside a drawing of a liver cut into slices">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f2f2">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/touch-icon.png">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a class="me" href="../index.html">Yalamber Ingnam</a>
+<nav aria-label="Main"><ul>
+<li><a href="../index.html#work" aria-current="page">Work</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../index.html#experience">Experience</a></li>
+<li><a href="../cv.html">CV</a></li>
+</ul></nav>
+</header>
+<main id="main">
+<article class="wrap">
+<header class="head"><h1>Recognising who is on campus, in real time</h1><p class="lede">A group-built prototype that finds people on camera, matches the faces it knows and sends the ones it doesn’t to a person for review.</p></header>
+<figure class="plate"><svg viewBox="0 0 456 134" role="img" aria-label="Four people on camera, each in a frame. Three are recognised and the fourth is unknown.">
+  <pattern id="p0" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="3.5" cy="3.5" r="2.7" fill="#0088b0"/></pattern>
+  <g fill="url(#p0)"><ellipse cx="47" cy="44" rx="16" ry="20"/><path d="M10 124c0-32 10-47 27-51h20c17 4 27 19 27 51z"/></g><g fill="none" stroke="#201e1d" stroke-width="1.6"><path d="M1 26V10h16M77 10h16v16M93 108v16h-16M17 124h-16v-16"/></g>
+  <pattern id="p1" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="3.5" cy="3.5" r="2.7" fill="#0088b0"/></pattern>
+  <g fill="url(#p1)"><ellipse cx="167" cy="44" rx="16" ry="20"/><path d="M130 124c0-32 10-47 27-51h20c17 4 27 19 27 51z"/></g><g fill="none" stroke="#201e1d" stroke-width="1.6"><path d="M121 26V10h16M197 10h16v16M213 108v16h-16M137 124h-16v-16"/></g>
+  <pattern id="p2" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="3.5" cy="3.5" r="2.7" fill="#0088b0"/></pattern>
+  <g fill="url(#p2)"><ellipse cx="287" cy="44" rx="16" ry="20"/><path d="M250 124c0-32 10-47 27-51h20c17 4 27 19 27 51z"/></g><g fill="none" stroke="#201e1d" stroke-width="1.6"><path d="M241 26V10h16M317 10h16v16M333 108v16h-16M257 124h-16v-16"/></g>
+  <pattern id="p3" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><circle cx="3.5" cy="3.5" r="2.7" fill="#d6006c"/></pattern>
+  <g fill="url(#p3)"><ellipse cx="407" cy="44" rx="16" ry="20"/><path d="M370 124c0-32 10-47 27-51h20c17 4 27 19 27 51z"/></g><g fill="none" stroke="#d6006c" stroke-width="4"><path d="M361 26V10h16M437 10h16v16M453 108v16h-16M377 124h-16v-16"/></g></svg><figcaption>Three people the system knows, and one it passes to a person to check.</figcaption></figure>
+<dl class="nums"><div><dt>Detection F1-score</dt><dd>0.943</dd></div><div><dt>False acceptances</dt><dd>2.5%</dd></div><div><dt>False rejections</dt><dd>2.6%</dd></div><div><dt>Frames a second, one camera</dt><dd>29.5</dd></div></dl>
+<div class="case">
+<div><section><h2>The problem</h2><div class="prose"><p>A campus camera sees everyone and recognises no one. Our team built a prototype that tells known people from unknown visitors while the video is still running.</p></div></section>
+<section><h2>How it works</h2><div class="prose"><p>A pretrained YOLOv8 model finds each person in the frame. ArcFace turns each face into an embedding, a list of numbers that describes it, and the system compares that with the faces already enrolled.</p>
+<p>A close match is logged by name. Anyone without one is logged as an unknown visitor for a person to check.</p></div></section>
+<section><h2>What we measured</h2><div class="prose"><p>Detection reached an F1-score of 0.943 on 75 frames. Over 700 recognition attempts there were 2.5% false acceptances and 2.6% false rejections, with one camera running at 29.5 frames a second.</p></div></section>
+<section><h2>What it can’t do</h2><div class="prose"><p>This was a small test of a prototype. Seventy-five frames can’t show how it would behave in poor light, in crowds or across many cameras.</p></div></section></div>
+<aside aria-label="Project facts"><dl class="facts"><div><dt>Kind</dt><dd>Master’s group project, MBUST, 2026</dd></div><div><dt>Test</dt><dd>75 frames and 700 recognition attempts</dd></div><div><dt>Tools</dt><dd>Python, OpenCV, YOLOv8, InsightFace, SQLite, Streamlit</dd></div></dl></aside>
+</div>
+<nav class="next" aria-label="More projects"><a href="hospital-canteen.html">Next: Two apps for a hospital canteen</a><a class="all" href="../index.html#work">All projects</a></nav>
+</article>
+</main>
+<footer class="field c" id="contact">
+<div class="wrap contact">
+<div class="ask"><h2>Let's work on something useful</h2>
+<div><p>I’d like to hear from hospitals, radiologists and researchers who work on liver imaging, and from anyone with data they can’t make sense of.</p>
+<p><a class="mail" href="mailto:Yalamberingnam@gmail.com">Yalamberingnam@gmail.com</a></p>
+<div class="acts"><button class="btn" type="button" data-copy="Yalamberingnam@gmail.com" hidden>Copy email address</button><a href="https://www.linkedin.com/in/yalamber-ingnam-a43131185/">Find me on LinkedIn</a></div></div></div>
+<div class="foot"><span>© 2026 Yalamber Ingnam, Kathmandu</span>
+<ul><li><a href="../index.html">Home</a></li><li><a href="../research.html">Research</a></li><li><a href="../cv.html">CV</a></li><li><a href="https://www.linkedin.com/in/yalamber-ingnam-a43131185/">LinkedIn</a></li></ul></div>
+</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

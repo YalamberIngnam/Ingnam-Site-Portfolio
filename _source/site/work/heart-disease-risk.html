@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting heart disease ten years ahead | Yalamber Ingnam</title>
+<meta name="description" content="I compared seven models on 4,238 patient records. One of the simplest, logistic regression, did best, and accuracy turned out to be the wrong thing to measure.">
+<link rel="canonical" href="https://yalamberingnam.github.io/work/heart-disease-risk.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yalamber Ingnam">
+<meta property="og:title" content="Predicting heart disease ten years ahead | Yalamber Ingnam">
+<meta property="og:description" content="I compared seven models on 4,238 patient records. One of the simplest, logistic regression, did best, and accuracy turned out to be the wrong thing to measure.">
+<meta property="og:url" content="https://yalamberingnam.github.io/work/heart-disease-risk.html">
+<meta property="og:image" content="https://yalamberingnam.github.io/assets/share.png">
+<meta property="og:image:alt" content="The name Yalamber Ingnam beside a drawing of a liver cut into slices">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f2f2">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/touch-icon.png">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a class="me" href="../index.html">Yalamber Ingnam</a>
+<nav aria-label="Main"><ul>
+<li><a href="../index.html#work" aria-current="page">Work</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../index.html#experience">Experience</a></li>
+<li><a href="../cv.html">CV</a></li>
+</ul></nav>
+</header>
+<main id="main">
+<article class="wrap">
+<header class="head"><h1>Predicting heart disease ten years ahead</h1><p class="lede">I compared seven models on 4,238 patient records. One of the simplest, logistic regression, did best, and accuracy turned out to be the wrong thing to measure.</p></header>
+<figure class="plate"><svg viewBox="0 0 480 124" role="img" aria-label="100 dots standing for patients, 15 of them large and magenta"><circle cx="12" cy="14" r="11" fill="#d6006c"/><circle cx="12" cy="38" r="11" fill="#d6006c"/><circle cx="12" cy="62" r="11" fill="#d6006c"/><circle cx="12" cy="86" r="11" fill="#d6006c"/><circle cx="12" cy="110" r="11" fill="#d6006c"/><circle cx="36" cy="14" r="11" fill="#d6006c"/><circle cx="36" cy="38" r="11" fill="#d6006c"/><circle cx="36" cy="62" r="11" fill="#d6006c"/><circle cx="36" cy="86" r="11" fill="#d6006c"/><circle cx="36" cy="110" r="11" fill="#d6006c"/><circle cx="60" cy="14" r="11" fill="#d6006c"/><circle cx="60" cy="38" r="11" fill="#d6006c"/><circle cx="60" cy="62" r="11" fill="#d6006c"/><circle cx="60" cy="86" r="11" fill="#d6006c"/><circle cx="60" cy="110" r="11" fill="#d6006c"/><circle cx="84" cy="14" r="6" fill="#0088b0"/><circle cx="84" cy="38" r="6" fill="#0088b0"/><circle cx="84" cy="62" r="6" fill="#0088b0"/><circle cx="84" cy="86" r="6" fill="#0088b0"/><circle cx="84" cy="110" r="6" fill="#0088b0"/><circle cx="108" cy="14" r="6" fill="#0088b0"/><circle cx="108" cy="38" r="6" fill="#0088b0"/><circle cx="108" cy="62" r="6" fill="#0088b0"/><circle cx="108" cy="86" r="6" fill="#0088b0"/><circle cx="108" cy="110" r="6" fill="#0088b0"/><circle cx="132" cy="14" r="6" fill="#0088b0"/><circle cx="132" cy="38" r="6" fill="#0088b0"/><circle cx="132" cy="62" r="6" fill="#0088b0"/><circle cx="132" cy="86" r="6" fill="#0088b0"/><circle cx="132" cy="110" r="6" fill="#0088b0"/><circle cx="156" cy="14" r="6" fill="#0088b0"/><circle cx="156" cy="38" r="6" fill="#0088b0"/><circle cx="156" cy="62" r="6" fill="#0088b0"/><circle cx="156" cy="86" r="6" fill="#0088b0"/><circle cx="156" cy="110" r="6" fill="#0088b0"/><circle cx="180" cy="14" r="6" fill="#0088b0"/><circle cx="180" cy="38" r="6" fill="#0088b0"/><circle cx="180" cy="62" r="6" fill="#0088b0"/><circle cx="180" cy="86" r="6" fill="#0088b0"/><circle cx="180" cy="110" r="6" fill="#0088b0"/><circle cx="204" cy="14" r="6" fill="#0088b0"/><circle cx="204" cy="38" r="6" fill="#0088b0"/><circle cx="204" cy="62" r="6" fill="#0088b0"/><circle cx="204" cy="86" r="6" fill="#0088b0"/><circle cx="204" cy="110" r="6" fill="#0088b0"/><circle cx="228" cy="14" r="6" fill="#0088b0"/><circle cx="228" cy="38" r="6" fill="#0088b0"/><circle cx="228" cy="62" r="6" fill="#0088b0"/><circle cx="228" cy="86" r="6" fill="#0088b0"/><circle cx="228" cy="110" r="6" fill="#0088b0"/><circle cx="252" cy="14" r="6" fill="#0088b0"/><circle cx="252" cy="38" r="6" fill="#0088b0"/><circle cx="252" cy="62" r="6" fill="#0088b0"/><circle cx="252" cy="86" r="6" fill="#0088b0"/><circle cx="252" cy="110" r="6" fill="#0088b0"/><circle cx="276" cy="14" r="6" fill="#0088b0"/><circle cx="276" cy="38" r="6" fill="#0088b0"/><circle cx="276" cy="62" r="6" fill="#0088b0"/><circle cx="276" cy="86" r="6" fill="#0088b0"/><circle cx="276" cy="110" r="6" fill="#0088b0"/><circle cx="300" cy="14" r="6" fill="#0088b0"/><circle cx="300" cy="38" r="6" fill="#0088b0"/><circle cx="300" cy="62" r="6" fill="#0088b0"/><circle cx="300" cy="86" r="6" fill="#0088b0"/><circle cx="300" cy="110" r="6" fill="#0088b0"/><circle cx="324" cy="14" r="6" fill="#0088b0"/><circle cx="324" cy="38" r="6" fill="#0088b0"/><circle cx="324" cy="62" r="6" fill="#0088b0"/><circle cx="324" cy="86" r="6" fill="#0088b0"/><circle cx="324" cy="110" r="6" fill="#0088b0"/><circle cx="348" cy="14" r="6" fill="#0088b0"/><circle cx="348" cy="38" r="6" fill="#0088b0"/><circle cx="348" cy="62" r="6" fill="#0088b0"/><circle cx="348" cy="86" r="6" fill="#0088b0"/><circle cx="348" cy="110" r="6" fill="#0088b0"/><circle cx="372" cy="14" r="6" fill="#0088b0"/><circle cx="372" cy="38" r="6" fill="#0088b0"/><circle cx="372" cy="62" r="6" fill="#0088b0"/><circle cx="372" cy="86" r="6" fill="#0088b0"/><circle cx="372" cy="110" r="6" fill="#0088b0"/><circle cx="396" cy="14" r="6" fill="#0088b0"/><circle cx="396" cy="38" r="6" fill="#0088b0"/><circle cx="396" cy="62" r="6" fill="#0088b0"/><circle cx="396" cy="86" r="6" fill="#0088b0"/><circle cx="396" cy="110" r="6" fill="#0088b0"/><circle cx="420" cy="14" r="6" fill="#0088b0"/><circle cx="420" cy="38" r="6" fill="#0088b0"/><circle cx="420" cy="62" r="6" fill="#0088b0"/><circle cx="420" cy="86" r="6" fill="#0088b0"/><circle cx="420" cy="110" r="6" fill="#0088b0"/><circle cx="444" cy="14" r="6" fill="#0088b0"/><circle cx="444" cy="38" r="6" fill="#0088b0"/><circle cx="444" cy="62" r="6" fill="#0088b0"/><circle cx="444" cy="86" r="6" fill="#0088b0"/><circle cx="444" cy="110" r="6" fill="#0088b0"/><circle cx="468" cy="14" r="6" fill="#0088b0"/><circle cx="468" cy="38" r="6" fill="#0088b0"/><circle cx="468" cy="62" r="6" fill="#0088b0"/><circle cx="468" cy="86" r="6" fill="#0088b0"/><circle cx="468" cy="110" r="6" fill="#0088b0"/></svg><figcaption>In every 100 patients, 15 developed heart disease within ten years.</figcaption></figure>
+<dl class="nums"><div><dt>Cross-validated AUC</dt><dd>0.725</dd></div><div><dt>AUC on unseen patients</dt><dd>0.693</dd></div><div><dt>Recall on unseen patients</dt><dd>0.605</dd></div></dl>
+<div class="case">
+<div><section><h2>The question</h2><div class="prose"><p>Which classical machine learning model best predicts who will develop coronary heart disease within ten years, using only what a routine check-up records? And does scaling the features change the answer?</p></div></section>
+<section><h2>Why accuracy misleads here</h2><div class="prose"><p>About 15 in every 100 patients in the data went on to develop heart disease. A model that says “no” to everyone is therefore right about 85% of the time, and finds none of the people it was built to find.</p>
+<p>So I judged the models by AUC and recall. Recall matters most, because the costly mistake is missing a patient who is at risk.</p></div></section>
+<section><h2>How I tested it</h2><div class="prose"><p>I compared logistic regression, naive Bayes, k-nearest neighbours, a decision tree, a support vector machine, a random forest and gradient boosting under one protocol.</p>
+<p>Filling gaps, scaling and SMOTE class balancing all happened inside cross-validation, so nothing from the validation patients leaked into training. A fifth of the data stayed untouched until the end.</p></div></section>
+<section><h2>What I found</h2><div class="prose"><p>Logistic regression came first, and the two ensembles did not beat it. Scaling made a meaningful difference to only one model, the support vector machine, which did better without it.</p></div></section>
+<section><h2>What it can’t do</h2><div class="prose"><p>An AUC of 0.693 is a modest result. At a recall of 0.605 the model still misses about four in ten patients who go on to develop the disease, so this is a study of method and not a tool for a clinic.</p></div></section></div>
+<aside aria-label="Project facts"><dl class="facts"><div><dt>Kind</dt><dd>Master’s project, MBUST, 2026</dd></div><div><dt>Data</dt><dd>4,238 records, public Framingham teaching set</dd></div><div><dt>Tools</dt><dd>Python, scikit-learn, imbalanced-learn</dd></div></dl></aside>
+</div>
+<nav class="next" aria-label="More projects"><a href="campus-identification.html">Next: Recognising who is on campus, in real time</a><a class="all" href="../index.html#work">All projects</a></nav>
+</article>
+</main>
+<footer class="field c" id="contact">
+<div class="wrap contact">
+<div class="ask"><h2>Let's work on something useful</h2>
+<div><p>I’d like to hear from hospitals, radiologists and researchers who work on liver imaging, and from anyone with data they can’t make sense of.</p>
+<p><a class="mail" href="mailto:Yalamberingnam@gmail.com">Yalamberingnam@gmail.com</a></p>
+<div class="acts"><button class="btn" type="button" data-copy="Yalamberingnam@gmail.com" hidden>Copy email address</button><a href="https://www.linkedin.com/in/yalamber-ingnam-a43131185/">Find me on LinkedIn</a></div></div></div>
+<div class="foot"><span>© 2026 Yalamber Ingnam, Kathmandu</span>
+<ul><li><a href="../index.html">Home</a></li><li><a href="../research.html">Research</a></li><li><a href="../cv.html">CV</a></li><li><a href="https://www.linkedin.com/in/yalamber-ingnam-a43131185/">LinkedIn</a></li></ul></div>
+</div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
