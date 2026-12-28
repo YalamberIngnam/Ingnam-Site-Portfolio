@@ -1,10 +1,10 @@
 /* Everything the site says lives here. Change it, then run: node build.mjs .. */
 
 export const site = {
-  url: 'https://yalamberingnam.github.io',
+  url: 'https://yalamberingnam.com.np',
   name: 'Yalamber Ingnam',
   email: 'Yalamberingnam@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/yalamber-ingnam-a43131185/',
+  linkedin: 'https://www.linkedin.com/in/yalamberingnam/',
   description:
     'Yalamber Ingnam is a data science researcher in Kathmandu, preparing a master’s thesis on AI that classifies and helps diagnose liver cancer from MRI.',
   cvFile: 'Yalamber-Ingnam-CV.pdf',
@@ -218,8 +218,10 @@ export const cv = {
     'Master’s research student preparing a thesis on artificial intelligence for classifying and diagnosing liver cancer from MRI, with a focus on hepatocellular carcinoma and a proposed Nepali MRI dataset. Recent projects include heart disease risk prediction from clinical data and a real-time computer vision system built with pretrained deep learning models. Background in computing, with practical experience in Oracle database administration, Android development and Python.',
   education: [
     { what: 'Master of Applied Science (MAS) by Research in Data Science', where: 'Madan Bhandari University of Science and Technology, Nepal', when: 'May 2026 to present' },
-    { what: 'Bachelor of Engineering in Computing (Computer Network Engineering), First Class with Honours', where: 'University of Northampton, UK, taught at Nami College (Naaya Aayam Multi-Disciplinary Institute), Kathmandu', when: '2018 to 2021',
-      points: ['Relevant modules: Artificial Intelligence Techniques (B+), Databases 2 (A), Mobile Computing (A).', 'Dissertation: IoT-Enabled Cooperative Blind-Curve Safety for Hilly Road and Automated Road Surface Anomaly Monitoring with GSM-Based Remote Reporting.', 'Recognised by Tribhuvan University as equivalent to its Bachelor’s Degree (IT).'] },
+    {
+      what: 'Bachelor of Engineering in Computing (Computer Network Engineering), First Class with Honours', where: 'University of Northampton, UK, taught at Nami College (Naaya Aayam Multi-Disciplinary Institute), Kathmandu', when: '2018 to 2021',
+      points: ['Relevant modules: Artificial Intelligence Techniques (B+), Databases 2 (A), Mobile Computing (A).', 'Dissertation: IoT-Enabled Cooperative Blind-Curve Safety for Hilly Road and Automated Road Surface Anomaly Monitoring with GSM-Based Remote Reporting.', 'Recognised by Tribhuvan University as equivalent to its Bachelor’s Degree (IT).']
+    },
     { what: 'Higher secondary (Grades XI and XII), Science', where: 'Little Angels’ Secondary School, Hattiban, Lalitpur', when: 'Completed 2018' },
     { what: 'School Leaving Certificate (SLC)', where: 'Cambridge Public High School, Old Baneshwor, Kathmandu', when: 'Completed 2016' },
   ],
@@ -240,45 +242,51 @@ export const cv = {
     ]],
   ],
   jobs: [
-    { role: 'Mobile Application Developer', place: 'Ehani Technologies', when: 'April 2024 to present, currently part-time', points: [
-      'Designed and developed cross-platform mobile applications using Flutter and Dart, applying Clean Architecture, MVVM (Model–View–ViewModel) and SOLID design principles.',
-      'Structured applications into presentation, domain and data layers, implementing separation of concerns, dependency injection and the Repository Pattern to improve maintainability and testability.',
-      'Designed and implemented the complete frontend architecture of a dual-application canteen management system for Sushma Koirala Memorial Hospital, comprising customer-facing and canteen management applications.',
-      'Developed customer-facing modules for menu browsing, cart management, order submission and order status tracking.',
-      'Engineered administrative interfaces supporting order queue management, menu CRUD operations and state-driven order lifecycle management.',
-      'Implemented reactive state management using Provider and BLoC, enabling consistent application state and event-driven UI updates.',
-      'Integrated RESTful APIs within a client-server architecture, implementing asynchronous HTTP communication, JSON serialisation, request interceptors and centralised exception handling.',
-      'Utilised Dart Futures, Streams and asynchronous programming techniques to perform non-blocking I/O operations and maintain UI responsiveness.',
-      'Developed an alumni networking platform connecting alumni and current students through user-generated content, dynamic news feeds and social interactions.',
-      'Implemented reusable widget libraries, modular feature-based components and local caching mechanisms to improve application performance and scalability.',
-      'Integrated authentication, session persistence and event-driven push notification services using JWT and Firebase Cloud Messaging.' ] },
-    { role: 'Oracle Database Administrator', place: 'World Distribution Nepal', when: 'December 2022 to March 2024', points: [
-      'Administered and monitored enterprise relational database infrastructure supporting mission-critical systems for Nepal Telecom, Nepal Police and other institutional clients.',
-      'Worked with Oracle Database architecture, including instance architecture, memory structures (SGA and PGA), background processes, logical storage structures and physical database files.',
-      'Assisted in upgrading the Nepal Telecommunications Authority’s enterprise Oracle Database to Oracle 19c, including compatibility assessments, pre-upgrade analysis and post-upgrade validation.',
-      'Supported high-availability and disaster recovery architectures using Oracle Real Application Clusters (RAC) and Oracle Data Guard across primary and disaster recovery environments.',
-      'Monitored distributed database infrastructure, including redo log transportation, standby database synchronisation, replication latency and database availability.',
-      'Managed Oracle Automatic Storage Management (ASM), disk groups, tablespaces and datafiles to support storage allocation and capacity planning.',
-      'Executed database backup and recovery procedures using RMAN, including full and incremental backups, archived redo log management and recovery validation.',
-      'Conducted database performance engineering using AWR, ADDM and ASH reports to identify inefficient SQL statements, resource contention, database wait events and I/O bottlenecks.',
-      'Analysed SQL execution plans, indexing strategies and query optimisation techniques to improve data retrieval efficiency.',
-      'Investigated transaction-level issues involving database locks, blocking sessions, concurrency and resource contention.',
-      'Administered database security through role-based access control (RBAC), user privileges, authentication policies and least-privilege principles.',
-      'Performed logical data migration and schema-level data transfers using Oracle Data Pump.',
-      'Developed SQL, PL/SQL and Linux shell scripts to automate database monitoring, health assessments and administrative workflows.',
-      'Conducted production incident investigation and root cause analysis using database alert logs, trace files and dynamic performance views.' ] },
-    { role: 'Android Developer', place: 'Chronelab Technologies', when: 'November 2021 to December 2022', points: [
-      'Developed and maintained native Android applications using Java, Kotlin and Android SDK within a layered MVVM software architecture.',
-      'Applied the Repository Pattern to separate remote API communication, local data persistence and application business logic.',
-      'Developed lifecycle-aware application components using Android Jetpack, ViewModel and LiveData to manage reactive data flows and UI state.',
-      'Resolved UI rendering defects and layout inconsistencies in the Sahakari cooperative financial services application using XML, Material Design and third-party UI libraries.',
-      'Optimised asynchronous network operations across financial and healthcare applications using Kotlin Coroutines, Java multithreading and background execution mechanisms.',
-      'Improved application responsiveness by separating network and I/O operations from the Android main thread, reducing the risk of Application Not Responding (ANR) errors.',
-      'Integrated RESTful services using Retrofit, OkHttp and Gson within a client-server architecture, implementing asynchronous request handling and JSON deserialisation.',
-      'Contributed to a real-time messaging module using an event-driven communication architecture, supporting asynchronous message transmission and dynamic conversation updates.',
-      'Implemented local data persistence and caching mechanisms using Room, SQLite and SharedPreferences.',
-      'Investigated application performance, runtime exceptions and memory consumption using Android Studio Profiler, Logcat and debugging tools.',
-      'Refactored existing application components following object-oriented design principles, modular programming and separation of concerns.' ] },
+    {
+      role: 'Mobile Application Developer', place: 'Ehani Technologies', when: 'April 2024 to present, currently part-time', points: [
+        'Designed and developed cross-platform mobile applications using Flutter and Dart, applying Clean Architecture, MVVM (Model–View–ViewModel) and SOLID design principles.',
+        'Structured applications into presentation, domain and data layers, implementing separation of concerns, dependency injection and the Repository Pattern to improve maintainability and testability.',
+        'Designed and implemented the complete frontend architecture of a dual-application canteen management system for Sushma Koirala Memorial Hospital, comprising customer-facing and canteen management applications.',
+        'Developed customer-facing modules for menu browsing, cart management, order submission and order status tracking.',
+        'Engineered administrative interfaces supporting order queue management, menu CRUD operations and state-driven order lifecycle management.',
+        'Implemented reactive state management using Provider and BLoC, enabling consistent application state and event-driven UI updates.',
+        'Integrated RESTful APIs within a client-server architecture, implementing asynchronous HTTP communication, JSON serialisation, request interceptors and centralised exception handling.',
+        'Utilised Dart Futures, Streams and asynchronous programming techniques to perform non-blocking I/O operations and maintain UI responsiveness.',
+        'Developed an alumni networking platform connecting alumni and current students through user-generated content, dynamic news feeds and social interactions.',
+        'Implemented reusable widget libraries, modular feature-based components and local caching mechanisms to improve application performance and scalability.',
+        'Integrated authentication, session persistence and event-driven push notification services using JWT and Firebase Cloud Messaging.']
+    },
+    {
+      role: 'Oracle Database Administrator', place: 'World Distribution Nepal', when: 'December 2022 to March 2024', points: [
+        'Administered and monitored enterprise relational database infrastructure supporting mission-critical systems for Nepal Telecom, Nepal Police and other institutional clients.',
+        'Worked with Oracle Database architecture, including instance architecture, memory structures (SGA and PGA), background processes, logical storage structures and physical database files.',
+        'Assisted in upgrading the Nepal Telecommunications Authority’s enterprise Oracle Database to Oracle 19c, including compatibility assessments, pre-upgrade analysis and post-upgrade validation.',
+        'Supported high-availability and disaster recovery architectures using Oracle Real Application Clusters (RAC) and Oracle Data Guard across primary and disaster recovery environments.',
+        'Monitored distributed database infrastructure, including redo log transportation, standby database synchronisation, replication latency and database availability.',
+        'Managed Oracle Automatic Storage Management (ASM), disk groups, tablespaces and datafiles to support storage allocation and capacity planning.',
+        'Executed database backup and recovery procedures using RMAN, including full and incremental backups, archived redo log management and recovery validation.',
+        'Conducted database performance engineering using AWR, ADDM and ASH reports to identify inefficient SQL statements, resource contention, database wait events and I/O bottlenecks.',
+        'Analysed SQL execution plans, indexing strategies and query optimisation techniques to improve data retrieval efficiency.',
+        'Investigated transaction-level issues involving database locks, blocking sessions, concurrency and resource contention.',
+        'Administered database security through role-based access control (RBAC), user privileges, authentication policies and least-privilege principles.',
+        'Performed logical data migration and schema-level data transfers using Oracle Data Pump.',
+        'Developed SQL, PL/SQL and Linux shell scripts to automate database monitoring, health assessments and administrative workflows.',
+        'Conducted production incident investigation and root cause analysis using database alert logs, trace files and dynamic performance views.']
+    },
+    {
+      role: 'Android Developer', place: 'Chronelab Technologies', when: 'November 2021 to December 2022', points: [
+        'Developed and maintained native Android applications using Java, Kotlin and Android SDK within a layered MVVM software architecture.',
+        'Applied the Repository Pattern to separate remote API communication, local data persistence and application business logic.',
+        'Developed lifecycle-aware application components using Android Jetpack, ViewModel and LiveData to manage reactive data flows and UI state.',
+        'Resolved UI rendering defects and layout inconsistencies in the Sahakari cooperative financial services application using XML, Material Design and third-party UI libraries.',
+        'Optimised asynchronous network operations across financial and healthcare applications using Kotlin Coroutines, Java multithreading and background execution mechanisms.',
+        'Improved application responsiveness by separating network and I/O operations from the Android main thread, reducing the risk of Application Not Responding (ANR) errors.',
+        'Integrated RESTful services using Retrofit, OkHttp and Gson within a client-server architecture, implementing asynchronous request handling and JSON deserialisation.',
+        'Contributed to a real-time messaging module using an event-driven communication architecture, supporting asynchronous message transmission and dynamic conversation updates.',
+        'Implemented local data persistence and caching mechanisms using Room, SQLite and SharedPreferences.',
+        'Investigated application performance, runtime exceptions and memory consumption using Android Studio Profiler, Logcat and debugging tools.',
+        'Refactored existing application components following object-oriented design principles, modular programming and separation of concerns.']
+    },
   ],
   skills: [
     ['Machine learning', 'scikit-learn, imbalanced-learn; classification (logistic regression, SVM, k-NN, Naive Bayes, decision tree, random forest, gradient boosting), SMOTE for class imbalance, feature scaling, leakage-safe pipelines, recommender systems'],
